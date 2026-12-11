@@ -1,0 +1,9 @@
+services:
+  library-label-desk:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: library-label-desk:1.0.0
+    ports:
+      - "8080:80"
+    restart: unless-stopped
